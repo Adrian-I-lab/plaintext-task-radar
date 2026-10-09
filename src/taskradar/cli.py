@@ -1,4 +1,4 @@
-"""Command line: `taskradar radar` and `taskradar lint`."""
+"""Command line: `taskradar radar`, `taskradar lint`, and the optional `taskradar capture`."""
 
 import argparse
 import json
@@ -7,6 +7,7 @@ from datetime import date
 from pathlib import Path
 
 from . import __version__
+from .capture import command as capture
 from .html import render as render_html
 from .lint import format_finding, lint
 from .parse import iter_notes
@@ -70,12 +71,15 @@ def make_parser() -> argparse.ArgumentParser:
     radar.add_argument("--fail-on-overdue", action="store_true", help="exit 2 if anything is late")
     lint_cmd = sub.add_parser("lint", help="check notes against the format rules")
     lint_cmd.add_argument("root", type=Path, help="folder of notes, or one note")
+    capture.add_parser(sub)
     return parser
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = make_parser()
     args = parser.parse_args(argv)
+    if args.command == "capture":
+        return capture.run(args)
     if not args.root.exists():
         parser.error(f"{args.root} does not exist")
     projects = list(iter_notes(args.root))
