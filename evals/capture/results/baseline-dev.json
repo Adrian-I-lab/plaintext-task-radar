@@ -1,0 +1,229 @@
+{
+  "method": "rules-baseline",
+  "split": "dev",
+  "today": "2026-10-14",
+  "n": 30,
+  "due_accuracy": 1.0,
+  "silent_wrong": 0.0,
+  "reject_rate": 0.0,
+  "needs_confirmation": 0.0,
+  "counts": {
+    "correct": 30,
+    "silent_wrong": 0,
+    "ok": 30,
+    "needs_confirmation": 0,
+    "rejected": 0
+  },
+  "items": [
+    {
+      "id": "d01",
+      "expected_due": "2026-10-16",
+      "expected_priority": null,
+      "predicted_due": "2026-10-16",
+      "status": "ok"
+    },
+    {
+      "id": "d02",
+      "expected_due": "2026-10-15",
+      "expected_priority": null,
+      "predicted_due": "2026-10-15",
+      "status": "ok"
+    },
+    {
+      "id": "d03",
+      "expected_due": "2026-10-19",
+      "expected_priority": null,
+      "predicted_due": "2026-10-19",
+      "status": "ok"
+    },
+    {
+      "id": "d04",
+      "expected_due": "2026-10-14",
+      "expected_priority": "high",
+      "predicted_due": "2026-10-14",
+      "status": "ok"
+    },
+    {
+      "id": "d05",
+      "expected_due": "2026-10-30",
+      "expected_priority": null,
+      "predicted_due": "2026-10-30",
+      "status": "ok"
+    },
+    {
+      "id": "d06",
+      "expected_due": null,
+      "expected_priority": null,
+      "predicted_due": null,
+      "status": "ok"
+    },
+    {
+      "id": "d07",
+      "expected_due": "2026-10-31",
+      "expected_priority": null,
+      "predicted_due": "2026-10-31",
+      "status": "ok"
+    },
+    {
+      "id": "d08",
+      "expected_due": "2026-10-17",
+      "expected_priority": null,
+      "predicted_due": "2026-10-17",
+      "status": "ok"
+    },
+    {
+      "id": "d09",
+      "expected_due": null,
+      "expected_priority": null,
+      "predicted_due": null,
+      "status": "ok"
+    },
+    {
+      "id": "d10",
+      "expected_due": "2026-10-19",
+      "expected_priority": null,
+      "predicted_due": "2026-10-19",
+      "status": "ok"
+    },
+    {
+      "id": "d11",
+      "expected_due": null,
+      "expected_priority": "low",
+      "predicted_due": null,
+      "status": "ok"
+    },
+    {
+      "id": "d12",
+      "expected_due": "2026-10-22",
+      "expected_priority": null,
+      "predicted_due": "2026-10-22",
+      "status": "ok"
+    },
+    {
+      "id": "d13",
+      "expected_due": "2026-10-17",
+      "expected_priority": null,
+      "predicted_due": "2026-10-17",
+      "status": "ok"
+    },
+    {
+      "id": "d14",
+      "expected_due": null,
+      "expected_priority": "high",
+      "predicted_due": null,
+      "status": "ok"
+    },
+    {
+      "id": "d15",
+      "expected_due": null,
+      "expected_priority": null,
+      "predicted_due": null,
+      "status": "ok"
+    },
+    {
+      "id": "d16",
+      "expected_due": "2026-11-05",
+      "expected_priority": null,
+      "predicted_due": "2026-11-05",
+      "status": "ok"
+    },
+    {
+      "id": "d17",
+      "expected_due": "2026-10-28",
+      "expected_priority": null,
+      "predicted_due": "2026-10-28",
+      "status": "ok"
+    },
+    {
+      "id": "d18",
+      "expected_due": "2026-10-23",
+      "expected_priority": null,
+      "predicted_due": "2026-10-23",
+      "status": "ok"
+    },
+    {
+      "id": "d19",
+      "expected_due": "2026-10-14",
+      "expected_priority": null,
+      "predicted_due": "2026-10-14",
+      "status": "ok"
+    },
+    {
+      "id": "d20",
+      "expected_due": "2026-10-28",
+      "expected_priority": null,
+      "predicted_due": "2026-10-28",
+      "status": "ok"
+    },
+    {
+      "id": "d21",
+      "expected_due": "2026-10-20",
+      "expected_priority": null,
+      "predicted_due": "2026-10-20",
+      "status": "ok"
+    },
+    {
+      "id": "d22",
+      "expected_due": null,
+      "expected_priority": "low",
+      "predicted_due": null,
+      "status": "ok"
+    },
+    {
+      "id": "d23",
+      "expected_due": "2026-10-29",
+      "expected_priority": null,
+      "predicted_due": "2026-10-29",
+      "status": "ok"
+    },
+    {
+      "id": "d24",
+      "expected_due": "2026-10-17",
+      "expected_priority": null,
+      "predicted_due": "2026-10-17",
+      "status": "ok"
+    },
+    {
+      "id": "d25",
+      "expected_due": "2026-10-15",
+      "expected_priority": "high",
+      "predicted_due": "2026-10-15",
+      "status": "ok"
+    },
+    {
+      "id": "d26",
+      "expected_due": null,
+      "expected_priority": null,
+      "predicted_due": null,
+      "status": "ok"
+    },
+    {
+      "id": "d27",
+      "expected_due": null,
+      "expected_priority": null,
+      "predicted_due": null,
+      "status": "ok"
+    },
+    {
+      "id": "d28",
+      "expected_due": "2026-11-30",
+      "expected_priority": null,
+      "predicted_due": "2026-11-30",
+      "status": "ok"
+    },
+    {
+      "id": "d29",
+      "expected_due": null,
+      "expected_priority": null,
+      "predicted_due": null,
+      "status": "ok"
+    },
+    {
+      "id": "d30",
+      "expected_due": "2026-10-18",
+      "expected_priority": "low",
+      "predicted_due": "2026-10-18",
+      "status": "ok"
+    }
+  ]
+}

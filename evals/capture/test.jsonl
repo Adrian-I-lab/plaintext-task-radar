@@ -1,0 +1,50 @@
+{"id": "t01", "capture": "ring the council about the bins by Monday", "expected": {"text": "Ring the council about the bins", "due": "2026-10-19", "priority": null}, "tags": ["weekday"]}
+{"id": "t02", "capture": "collect the dry cleaning tomorrow", "expected": {"text": "Collect the dry cleaning", "due": "2026-10-15", "priority": null}, "tags": ["relative"]}
+{"id": "t03", "capture": "send the invoice to Jonah next Tuesday", "expected": {"text": "Send the invoice to Jonah", "due": "2026-10-20", "priority": null}, "tags": ["next_weekday"]}
+{"id": "t04", "capture": "urgent: replace the smoke alarm battery today", "expected": {"text": "Replace the smoke alarm battery", "due": "2026-10-14", "priority": "high"}, "tags": ["relative", "priority"]}
+{"id": "t05", "capture": "book the vet for 3/11", "expected": {"text": "Book the vet", "due": "2026-11-03", "priority": null}, "tags": ["explicit"]}
+{"id": "t06", "capture": "fix the gate latch", "expected": {"text": "Fix the gate latch", "due": null, "priority": null}, "tags": ["none"]}
+{"id": "t07", "capture": "pay the water bill by the end of the month", "expected": {"text": "Pay the water bill", "due": "2026-10-31", "priority": null}, "tags": ["month_end"]}
+{"id": "t08", "capture": "reply to Lena in 5 days", "expected": {"text": "Reply to Lena", "due": "2026-10-19", "priority": null}, "tags": ["relative"]}
+{"id": "t09", "capture": "repot the fern later", "expected": {"text": "Repot the fern later", "due": null, "priority": null}, "tags": ["ambiguous"]}
+{"id": "t10", "capture": "start the tax return next week", "expected": {"text": "Start the tax return", "due": "2026-10-19", "priority": null}, "tags": ["relative"]}
+{"id": "t11", "capture": "someday learn to bake sourdough", "expected": {"text": "Learn to bake sourdough", "due": null, "priority": "low"}, "tags": ["priority", "none"]}
+{"id": "t12", "capture": "lodge the warranty claim 2026-11-02", "expected": {"text": "Lodge the warranty claim", "due": "2026-11-02", "priority": null}, "tags": ["explicit"]}
+{"id": "t13", "capture": "hang the new curtains on Thursday", "expected": {"text": "Hang the new curtains", "due": "2026-10-15", "priority": null}, "tags": ["weekday"]}
+{"id": "t14", "capture": "asap cancel the old phone plan", "expected": {"text": "Cancel the old phone plan", "due": null, "priority": "high"}, "tags": ["priority", "none"]}
+{"id": "t15", "capture": "picked up the keys this morning", "expected": {"text": "Picked up the keys", "due": null, "priority": null}, "tags": ["past"]}
+{"id": "t16", "capture": "deliver the raffle prizes by 12 November", "expected": {"text": "Deliver the raffle prizes", "due": "2026-11-12", "priority": null}, "tags": ["explicit"]}
+{"id": "t17", "capture": "return the borrowed tent in a fortnight", "expected": {"text": "Return the borrowed tent", "due": "2026-10-28", "priority": null}, "tags": ["relative"]}
+{"id": "t18", "capture": "service the lawnmower next Saturday", "expected": {"text": "Service the lawnmower", "due": "2026-10-24", "priority": null}, "tags": ["next_weekday"]}
+{"id": "t19", "capture": "buy a birthday card on Friday", "expected": {"text": "Buy a birthday card", "due": "2026-10-16", "priority": null}, "tags": ["weekday"]}
+{"id": "t20", "capture": "organise the photo albums in 3 weeks", "expected": {"text": "Organise the photo albums", "due": "2026-11-04", "priority": null}, "tags": ["relative"]}
+{"id": "t21", "capture": "renew the passport by 15/12/2026", "expected": {"text": "Renew the passport", "due": "2026-12-15", "priority": null}, "tags": ["explicit"]}
+{"id": "t22", "capture": "when you can, label the spice jars", "expected": {"text": "Label the spice jars", "due": null, "priority": "low"}, "tags": ["priority", "none"]}
+{"id": "t23", "capture": "send the RSVP by Nov 6", "expected": {"text": "Send the RSVP", "due": "2026-11-06", "priority": null}, "tags": ["explicit"]}
+{"id": "t24", "capture": "clean the barbecue this weekend", "expected": {"text": "Clean the barbecue", "due": "2026-10-17", "priority": null}, "tags": ["relative"]}
+{"id": "t25", "capture": "important: confirm the flights by Tuesday", "expected": {"text": "Confirm the flights", "due": "2026-10-20", "priority": "high"}, "tags": ["weekday", "priority"]}
+{"id": "t26", "capture": "look into solar panels", "expected": {"text": "Look into solar panels", "due": null, "priority": null}, "tags": ["none"]}
+{"id": "t27", "capture": "sent the thank-you notes on Monday", "expected": {"text": "Sent the thank-you notes", "due": null, "priority": null}, "tags": ["past"]}
+{"id": "t28", "capture": "finalise the club budget end of next month", "expected": {"text": "Finalise the club budget", "due": "2026-11-30", "priority": null}, "tags": ["month_end"]}
+{"id": "t29", "capture": "sort out the garden shed eventually", "expected": {"text": "Sort out the garden shed eventually", "due": null, "priority": null}, "tags": ["ambiguous"]}
+{"id": "t30", "capture": "wash the car on Sunday, low priority", "expected": {"text": "Wash the car", "due": "2026-10-18", "priority": "low"}, "tags": ["weekday", "priority"]}
+{"id": "t31", "capture": "drop the forms at the school by Wednesday", "expected": {"text": "Drop the forms at the school", "due": "2026-10-14", "priority": null}, "tags": ["weekday"]}
+{"id": "t32", "capture": "call Gran tomorrow, urgent", "expected": {"text": "Call Gran", "due": "2026-10-15", "priority": "high"}, "tags": ["relative", "priority"]}
+{"id": "t33", "capture": "upload the club photos next Sunday", "expected": {"text": "Upload the club photos", "due": "2026-10-25", "priority": null}, "tags": ["next_weekday"]}
+{"id": "t34", "capture": "check the tyre pressure in a week", "expected": {"text": "Check the tyre pressure", "due": "2026-10-21", "priority": null}, "tags": ["relative"]}
+{"id": "t35", "capture": "write the meeting notes by 23/10", "expected": {"text": "Write the meeting notes", "due": "2026-10-23", "priority": null}, "tags": ["explicit"]}
+{"id": "t36", "capture": "find a plumber for the laundry", "expected": {"text": "Find a plumber for the laundry", "due": null, "priority": null}, "tags": ["none"]}
+{"id": "t37", "capture": "prepare the quiz questions by end of month", "expected": {"text": "Prepare the quiz questions", "due": "2026-10-31", "priority": null}, "tags": ["month_end"]}
+{"id": "t38", "capture": "order the school uniform on 2 January", "expected": {"text": "Order the school uniform", "due": "2027-01-02", "priority": null}, "tags": ["explicit", "year_rollover"]}
+{"id": "t39", "capture": "returned the library books yesterday", "expected": {"text": "Returned the library books", "due": null, "priority": null}, "tags": ["past"]}
+{"id": "t40", "capture": "update the club website next Thursday", "expected": {"text": "Update the club website", "due": "2026-10-22", "priority": null}, "tags": ["next_weekday"]}
+{"id": "t41", "capture": "buy paint for the fence in 10 days", "expected": {"text": "Buy paint for the fence", "due": "2026-10-24", "priority": null}, "tags": ["relative"]}
+{"id": "t42", "capture": "clear the gutters before winter", "expected": {"text": "Clear the gutters before winter", "due": null, "priority": null}, "tags": ["ambiguous"]}
+{"id": "t43", "capture": "renew the gym membership by 31/10", "expected": {"text": "Renew the gym membership", "due": "2026-10-31", "priority": null}, "tags": ["explicit"]}
+{"id": "t44", "capture": "medium priority: tidy the bookshelf on Saturday", "expected": {"text": "Tidy the bookshelf", "due": "2026-10-17", "priority": "medium"}, "tags": ["weekday", "priority"]}
+{"id": "t45", "capture": "plan the camping trip next week", "expected": {"text": "Plan the camping trip", "due": "2026-10-19", "priority": null}, "tags": ["relative"]}
+{"id": "t46", "capture": "chase the refund from the airline asap", "expected": {"text": "Chase the refund from the airline", "due": null, "priority": "high"}, "tags": ["priority", "none"]}
+{"id": "t47", "capture": "pick the paint colours on Tuesday", "expected": {"text": "Pick the paint colours", "due": "2026-10-20", "priority": null}, "tags": ["weekday"]}
+{"id": "t48", "capture": "send the minutes to the committee tomorrow", "expected": {"text": "Send the minutes to the committee", "due": "2026-10-15", "priority": null}, "tags": ["relative"]}
+{"id": "t49", "capture": "set up the new printer", "expected": {"text": "Set up the new printer", "due": null, "priority": null}, "tags": ["none"]}
+{"id": "t50", "capture": "book the hall for 2027-02-14", "expected": {"text": "Book the hall", "due": "2027-02-14", "priority": null}, "tags": ["explicit"]}
